@@ -1,0 +1,14 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = '4001';
+process.env.APP_NAME = 'furniture-ecommerce-backend-test';
+process.env.API_PREFIX = '/api/v1';
+process.env.CLIENT_URL = 'http://localhost:3000';
+process.env.CORS_ORIGIN = 'http://localhost:3000';
+process.env.DATABASE_URL = 'postgresql://postgres:postgres@localhost:5432/furniture_ecommerce_test';
+process.env.REDIS_URL = 'redis://localhost:6379';
+process.env.JWT_ACCESS_SECRET = 'test-access-secret-123456789012345678901234';
+process.env.JWT_REFRESH_SECRET = 'test-refresh-secret-12345678901234567890123';
+process.env.JWT_EMAIL_SECRET = 'test-email-secret-1234567890123456789012345';
+process.env.JWT_RESET_SECRET = 'test-reset-secret-1234567890123456789012345';
+process.env.LOG_LEVEL = 'error';
+process.env.PAYMENT_WEBHOOK_SECRET = 'replace-me';
